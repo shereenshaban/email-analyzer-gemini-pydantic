@@ -33,7 +33,7 @@ email-analyzer-gemini-pydantic/
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/email-analyzer-gemini-pydantic.git](https://github.com/YOUR_USERNAME/email-analyzer-gemini-pydantic.git)
+git clone [https://github.com/YOUR_USERNAME/email-analyzer-gemini-pydantic.git](https://github.com/shereenshaban/email-analyzer-gemini-pydantic.git)
 cd email-analyzer-gemini-pydantic
 ```
 
