@@ -1,0 +1,1 @@
+# email-analyzer-gemini-pydantic
